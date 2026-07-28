@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nawarkhel Project - Presentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+            overflow: hidden;
+        }
+
+        .presentation {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+        }
+
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            padding: 60px;
+            background: white;
+            animation: slideIn 0.5s ease-out;
+        }
+
+        .slide.active {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Title Slide */
+        .slide.title-slide {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .slide.title-slide h1 {
+            font-size: 4.5em;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .slide.title-slide h2 {
+            font-size: 2.2em;
+            font-weight: 300;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .slide.title-slide .logo-container {
+            margin-bottom: 40px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .slide.title-slide .logo-container img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 6px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            background: white;
+            padding: 10px;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .slide.title-slide .subtitle {
+            font-size: 1.6em;
+            margin-top: 50px;
+            padding: 20px 40px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            display: inline-block;
+        }
+
+        .slide.title-slide .version-info {
+            font-size: 1.2em;
+            margin-top: 30px;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        /* Content Slides */
+        .slide h1 {
+            font-size: 3em;
+            color: #667eea;
+            margin-bottom: 40px;
+            border-bottom: 4px solid #764ba2;
+            padding-bottom: 15px;
+        }
+
+        .slide h2 {
+            font-size: 2em;
+            color: #764ba2;
+            margin: 30px 0 20px;
+        }
+
+        .slide h3 {
+            font-size: 1.5em;
+            color: #667eea;
+            margin: 20px 0 10px;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .feature-box {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .feature-box h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+
+        .feature-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .feature-box li {
+            padding: 8px 0;
+            font-size: 1.1em;
+            color: #333;
+        }
+
+        .feature-box li:before {
+            content: "✅ ";
+            margin-right: 10px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .stat-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .stat-box .number {
+            font-size: 3em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .stat-box .label {
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            max-width: 1000px;
+        }
+
+        .tech-badge {
+            background: #667eea;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.2em;
+            font-weight: 500;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .workflow-diagram {
+            background: #f5f7fa;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 900px;
+            font-size: 1.1em;
+            line-height: 2;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .workflow-step {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            margin: 5px;
+        }
+
+        .arrow {
+            display: inline-block;
+            color: #764ba2;
+            font-size: 1.5em;
+            margin: 0 10px;
+        }
+
+        /* Navigation */
+        .nav-buttons {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            gap: 15px;
+            z-index: 1000;
+        }
+
+        .nav-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 1.1em;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+
+        .nav-btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 7px 20px rgba(0,0,0,0.4);
+        }
+
+        .nav-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .slide-counter {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-size: 1.1em;
+            z-index: 1000;
+        }
+
+        .bullet-list {
+            font-size: 1.3em;
+            line-height: 2;
+            max-width: 1000px;
+        }
+
+        .bullet-list li {
+            margin: 15px 0;
+            padding-left: 10px;
+        }
+
+        table {
+            width: 100%;
+            max-width: 1000px;
+            border-collapse: collapse;
+            font-size: 1.2em;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background: #f5f7fa;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 900px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+
+        .highlight-box h2 {
+            color: #2d3436;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation">
+        <!-- Slide 1: Title -->
+        <div class="slide title-slide active">
+            <div class="logo-container">
+                <img src="../img/nk-logo.png" alt="Nawarkhel Logo">
+            </div>
+            <h1 style="color: #ebf1f2;">NAWARKHEL PROJECT</h1>
+            <h2 style="color: #ebf1f2;">Community Management System
+            <br>
+            by<br>Shahab Khan</h2>
+            <div class="subtitle">
+                A Complete Web-Based Solution for Community Administration
+            </div>
+            <div class="version-info">
+                <p>Version 2.0 | Production Ready</p>
+                <p>November 2025</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Introduction -->
+        <div class="slide">
+            <h1>📖 Introduction</h1>
+            <div style="max-width: 1000px; text-align: center;">
+                <h2 style="color: #667eea; margin-bottom: 30px;">What is Nawarkhel Project?</h2>
+                <p style="font-size: 1.4em; line-height: 1.8; text-align: justify; margin-bottom: 40px;">
+                    The <strong>Nawarkhel Project</strong> is a comprehensive web-based community management system 
+                    specifically designed to serve the Nawar Khel community. It digitalizes and streamlines traditional 
+                    community administration processes, making them more efficient, transparent, and accessible.
+                </p>
+                
+                <div class="highlight-box" style="text-align: left;">
+                    <h3 style="color: #2d3436; margin-bottom: 20px;">🎯 Project Goals</h3>
+                    <ul style="font-size: 1.2em; line-height: 2; list-style: none; padding: 0;">
+                        <li>✅ Centralize community data management</li>
+                        <li>👨‍👩‍👧‍👦 Family Relations</li>
+                        <li>👨Individual Profiling</li>     
+                        <li>✅ Facilitate dispute resolution through traditional Jirga system</li>
+                        <li>✅ Organize youth engagement and events</li>
+                        <li>✅ Maintain transparency in community administration</li>
+                        <li>✅ Provide digital records and documentation</li>
+                    </ul>
+                </div>
+
+                <div style="margin-top: 40px; padding: 25px; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); border-radius: 15px;">
+                    <h3 style="color: #764ba2; margin-bottom: 15px;">🌍 Serving the Community Since 2025</h3>
+                    <p style="font-size: 1.3em; margin: 0;">
+                        A modern solution bridging traditional community values with digital efficiency
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Overview -->
+        <div class="slide">
+            <h1>📋 Project Overview</h1>
+            <div class="content-grid">
+                <div class="feature-box">
+                    <h3>👥 Population Management</h3>
+                    <ul>
+                        <li>Complete demographic database</li>
+                        <li>Family relationships tracking</li>
+                        <li>Village-based organization</li>
+                        <li>Education & occupation data</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>🎓 Youth Convention</h3>
+                    <ul>
+                        <li>Online registration portal</li>
+                        <li>Admin approval workflow</li>
+                        <li>PDF invitations & certificates</li>
+                        <li>Attendance management</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>⚖️ Dispute Resolution</h3>
+                    <ul>
+                        <li>Jirga management system</li>
+                        <li>Case tracking & scheduling</li>
+                        <li>Decision recording</li>
+                        <li>Complete audit trail</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>⚠️ Warning System</h3>
+                    <ul>
+                        <li>Issue community warnings</li>
+                        <li>Public display with alerts</li>
+                        <li>PDF letter generation (Urdu)</li>
+                        <li>Action tracking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Technology Stack -->
+        <div class="slide">
+            <h1>🏗️ Technology Stack</h1>
+            <div style="text-align: center;">
+                <h2 style="margin-bottom: 40px;">Built with Modern Web Technologies</h2>
+                <div class="tech-stack">
+                    <div class="tech-badge">Core PHP 7.3+</div>
+                    <div class="tech-badge">MySQL / MariaDB</div>
+                    <div class="tech-badge">Bootstrap 5.3</div>
+                    <div class="tech-badge">JavaScript</div>
+                    <div class="tech-badge">HTML5 / CSS3</div>
+                    <div class="tech-badge">FPDF / TFPDF</div>
+                    <div class="tech-badge">PDO Security</div>
+                    <div class="tech-badge">AJAX</div>
+                </div>
+                <div class="highlight-box" style="margin-top: 60px;">
+                    <h2>✅ PHP 8 Compatible</h2>
+                    <p style="font-size: 1.3em; margin: 0;">Full backward compatibility with modern PHP versions</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Key Statistics -->
+        <div class="slide">
+            <h1>📊 Project Statistics</h1>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="number">60+</div>
+                    <div class="label">PHP Files</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">25+</div>
+                    <div class="label">Database Tables</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">150+</div>
+                    <div class="label">Permissions</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">15,000+</div>
+                    <div class="label">Lines of Code</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">1000+</div>
+                    <div class="label">Tested Users</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">8</div>
+                    <div class="label">Major Modules</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">25+</div>
+                    <div class="label">Documentation Pages</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">6</div>
+                    <div class="label">PDF Templates</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Security Features -->
+        <div class="slide">
+            <h1>🔐 Security Features</h1>
+            <div class="content-grid">
+                <div class="feature-box">
+                    <h3>🛡️ Data Protection</h3>
+                    <ul>
+                        <li>PDO Prepared Statements</li>
+                        <li>SQL Injection Prevention</li>
+                        <li>Input Sanitization</li>
+                        <li>File Upload Validation</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>🔑 Authentication</h3>
+                    <ul>
+                        <li>Secure Password Hashing</li>
+                        <li>Session Management</li>
+                        <li>CSRF Protection</li>
+                        <li>Activity Logging</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>👥 Access Control</h3>
+                    <ul>
+                        <li>Role-Based Permissions</li>
+                        <li>Granular Authorization</li>
+                        <li>3 Default Roles</li>
+                        <li>Custom Role Creation</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>📝 Audit Trail</h3>
+                    <ul>
+                        <li>Complete Activity Logs</li>
+                        <li>User Session Tracking</li>
+                        <li>IP Address Recording</li>
+                        <li>Action Timestamps</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Performance Metrics -->
+        <div class="slide">
+            <h1>📈 Performance Metrics</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Operation</th>
+                        <th>Response Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Header/Menu Loading</td>
+                        <td>&lt; 3ms</td>
+                        <td>✅ Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>Users List Page</td>
+                        <td>&lt; 1ms</td>
+                        <td>✅ Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>Permissions Page</td>
+                        <td>&lt; 4ms</td>
+                        <td>✅ Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>Dashboard Loading</td>
+                        <td>&lt; 9ms</td>
+                        <td>✅ Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>Form Submissions</td>
+                        <td>~130ms</td>
+                        <td>✅ Good</td>
+                    </tr>
+                    <tr>
+                        <td>Concurrent Users (200)</td>
+                        <td>&lt; 1ms</td>
+                        <td>✅ Outstanding</td>
+                    </tr>
+                    <tr>
+                        <td>Memory Usage</td>
+                        <td>2MB peak</td>
+                        <td>✅ Excellent</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Slide 8: Registration Form Features -->
+        <div class="slide">
+            <h1>📋 Registration Form Features</h1>
+            <div class="content-grid">
+                <div class="feature-box">
+                    <h3>📝 Personal Information</h3>
+                    <ul>
+                        <li>Full Name (Urdu & English)</li>
+                        <li>CNIC (Auto-formatted)</li>
+                        <li>Date of Birth & Age Calculation</li>
+                        <li>Contact Number</li>
+                        <li>Current Address</li>
+                        <li>Blood Group Selection</li>
+                        <li>Marital Status</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>👨‍👩‍👧‍👦 Family Relations</h3>
+                    <ul>
+                        <li>Father's Name (Auto-complete)</li>
+                        <li>Grandfather's Name</li>
+                        <li>Children Registration</li>
+                        <li>Spouse Information</li>
+                        <li>Relative Linking System</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>🎓 Education & Career</h3>
+                    <ul>
+                        <li>Education Level Selection</li>
+                        <li>Specialization (if applicable)</li>
+                        <li>Multiple Occupations</li>
+                        <li>Professional Details</li>
+                        <li>Area of Expertise</li>
+                    </ul>
+                </div>
+                <div class="feature-box">
+                    <h3>📸 Additional Data</h3>
+                    <ul>
+                        <li>Photo Upload (JPG/PNG)</li>
+                        <li>Village Selection</li>
+                        <li>Duplicate Detection</li>
+                        <li>Auto-save Draft</li>
+                        <li>Validation & Error Handling</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Person Registration Workflow -->
+        <div class="slide">
+            <h1>📝 Person Registration Workflow</h1>
+            <div class="workflow-diagram">
+                <div class="workflow-step">Enter Personal Details</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">CNIC Validation</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Family Relations</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Father & Grandfather Info</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Education & Occupation</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Specialization Details</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Upload Photo</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Village Assignment</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Duplicate Check</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Save Record</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Generate ID</div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Dispute Resolution Introduction -->
+        <div class="slide">
+            <h1>⚖️ Dispute Resolution System</h1>
+            <div style="max-width: 1000px; text-align: center;">
+                <h2 style="color: #667eea; margin-bottom: 30px;">Traditional Jirga Management</h2>
+                <p style="font-size: 1.4em; line-height: 1.8; text-align: justify; margin-bottom: 40px;">
+                    The <strong>Dispute Resolution System</strong> digitizes the traditional Jirga (arbitration) process, 
+                    enabling community members to submit disputes online, track their progress, and receive decisions 
+                    through a transparent and organized workflow.
+                </p>
+                
+                <div class="content-grid" style="text-align: left;">
+                    <div class="feature-box">
+                        <h3>🌐 Public Features</h3>
+                        <ul>
+                            <li>CNIC-based dispute submission</li>
+                            <li>Track status by CNIC or tracking number</li>
+                            <li>View decisions and timeline</li>
+                            <li>Download decision PDFs</li>
+                        </ul>
+                    </div>
+                    <div class="feature-box">
+                        <h3>👨‍💼 Admin Features</h3>
+                        <ul>
+                            <li>Approve/reject disputes</li>
+                            <li>Assign Jirga panel members</li>
+                            <li>Schedule hearings</li>
+                            <li>Record & approve decisions</li>
+                            <li>Generate reports & statistics</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="margin-top: 40px; padding: 25px; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); border-radius: 15px;">
+                    <h3 style="color: #764ba2; margin-bottom: 15px;">⚖️ Bridging Tradition with Technology</h3>
+                    <p style="font-size: 1.3em; margin: 0;">
+                        Maintaining cultural dispute resolution while providing modern tracking and documentation
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Dispute Workflow -->
+        <div class="slide">
+            <h1>⚖️ Dispute Resolution Workflow</h1>
+            <div class="workflow-diagram">
+                <div class="workflow-step">Citizen Submit</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Admin Review</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Approve/Reject</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Assign Jirga Panel</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Schedule Hearing</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Upload Evidence</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Record Decision</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Admin Approval</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Generate PDF</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Notify Citizen</div>
+            </div>
+        </div>
+
+        <!-- Slide 12: Youth Convention Workflow -->
+        <div class="slide">
+            <h1>🎓 Youth Convention Workflow</h1>
+            <div class="workflow-diagram">
+                <div class="workflow-step">Online Registration</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Admin Review</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Approve/Reject</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Payment Status</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Assign Table</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Generate Invitation</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Attendance Sheet</div>
+                <div class="arrow">→</div>
+                <div class="workflow-step">Event Check-in</div>
+                <br><br>
+                <div class="arrow">↓</div>
+                <br><br>
+                <div class="workflow-step">Appreciation Certificate</div>
+            </div>
+        </div>
+
+        <!-- Slide 13: System Modules -->
+        <div class="slide">
+            <h1>🎯 System Modules</h1>
+            <div style="display: flex; flex-direction: column; gap: 20px; max-width: 1000px;">
+                <div class="feature-box">
+                    <h3>📊 Dashboard</h3>
+                    <p style="font-size: 1.1em;">Key statistics, quick access to features, recent activities feed</p>
+                </div>
+                <div class="feature-box">
+                    <h3>📈 Reports Module</h3>
+                    <p style="font-size: 1.1em;">People reports, duplicates detection, occupation & education stats, village-wise data</p>
+                </div>
+                <div class="feature-box">
+                    <h3>🌐 Public Access</h3>
+                    <p style="font-size: 1.1em;">Person registration/search, dispute submission/tracking, youth convention registration</p>
+                </div>
+                <div class="feature-box">
+                    <h3>👨‍💼 Admin Access</h3>
+                    <p style="font-size: 1.1em;">Full CRUD operations, user management, permissions, dispute workflow, warning system</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 14: Key Achievements -->
+        <div class="slide">
+            <h1>🌟 Key Achievements</h1>
+            <ul class="bullet-list">
+                <li>✅ <strong>Scalability</strong> - Tested with 1000+ users</li>
+                <li>✅ <strong>Performance</strong> - Sub-10ms response times</li>
+                <li>✅ <strong>Security</strong> - Enterprise-grade protection</li>
+                <li>✅ <strong>Usability</strong> - Intuitive, responsive interface</li>
+                <li>✅ <strong>Documentation</strong> - 25+ comprehensive guides</li>
+                <li>✅ <strong>Modular Design</strong> - Easy to extend & customize</li>
+                <li>✅ <strong>Production Ready</strong> - Complete error handling</li>
+                <li>✅ <strong>Multi-Language</strong> - Urdu PDF support</li>
+                <li>✅ <strong>Mobile Friendly</strong> - Responsive across devices</li>
+            </ul>
+        </div>
+
+        <!-- Slide 15: Database Overview -->
+        <div class="slide">
+            <h1>💾 Database Overview</h1>
+            <table style="font-size: 1em;">
+                <thead>
+                    <tr>
+                        <th>Table</th>
+                        <th>Purpose</th>
+                        <th>Avg Records</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>persons</td><td>Individual records</td><td>1000+</td></tr>
+                    <tr><td>relatives</td><td>Family relations</td><td>3000+</td></tr>
+                    <tr><td>villages</td><td>Village list</td><td>50+</td></tr>
+                    <tr><td>users</td><td>System users</td><td>100+</td></tr>
+                    <tr><td>permissions</td><td>System permissions</td><td>150+</td></tr>
+                    <tr><td>disputes</td><td>Dispute cases</td><td>200+</td></tr>
+                    <tr><td>warnings</td><td>Warning records</td><td>500+</td></tr>
+                    <tr><td>youth_convention</td><td>Event registrations</td><td>300+</td></tr>
+                    <tr><td>user_activity_logs</td><td>Audit trail</td><td>10,000+</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Slide 16: Future Targets -->
+        <div class="slide">
+            <h1>🎯 Our Future Targets</h1>
+            <div style="max-width: 1000px;">
+                <h2 style="color: #667eea; margin-bottom: 40px; text-align: center;">Our Future Targets</h2>
+                
+                <div class="content-grid">
+                    <div class="feature-box">
+                        <h3>🏛️ Preservation of History & Development Committee</h3>
+                        <p style="font-size: 1.1em; margin-top: 10px;">Preserving community heritage and driving infrastructure development</p>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <h3>📱 Social Media & Communication Committee</h3>
+                        <p style="font-size: 1.1em; margin-top: 10px;">Enhancing digital presence and community connectivity</p>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <h3>🌾 E-Agriculture Committee</h3>
+                        <p style="font-size: 1.1em; margin-top: 10px;">Modernizing farming practices with digital solutions</p>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <h3>💼 Career Counseling Committee</h3>
+                        <p style="font-size: 1.1em; margin-top: 10px;">Guiding youth toward professional success</p>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <h3>🔧 Technical Education Committee</h3>
+                        <p style="font-size: 1.1em; margin-top: 10px;">Promoting vocational and technical skill development</p>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <h3>🤝 Linking up DRC Committee</h3>
+                        <p style="font-size: 1.1em; margin-top: 10px;">Strengthening District Resolution Council connections</p>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <h3>🔗 Liaison Committee</h3>
+                        <p style="font-size: 1.1em; margin-top: 10px;">Building bridges with government and organizations</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 40px; padding: 25px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; text-align: center; color: white;">
+                    <h3 style="color: white; margin-bottom: 15px;">🚀 Building Tomorrow, Together</h3>
+                    <p style="font-size: 1.3em; margin: 0;">
+                        Committed to comprehensive community development and empowerment
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 17: Thank You -->
+        <div class="slide title-slide">
+            <div class="logo-container">
+                <img src="../img/nk-logo.png" alt="Nawarkhel Logo">
+            </div>
+            <h1 style="color: white;">Thank You</h1>
+            <h2 style="color: white;">NAWARKHEL PROJECT</h2>
+            <p style="font-size: 1.5em; margin-top: 40px; color: white;">Community Management System</p>
+            <p style="font-size: 1.3em; margin-top: 30px; opacity: 0.9; color: white;">Built with ❤️ for the Nawar Khel Community by Shahab Khan</p>
+            <div style="margin-top: 60px; font-size: 1.2em; opacity: 0.8; color: white;">
+                <p>Version 2.0 | Production Ready</p>
+                <p>November 2025</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="slide-counter">
+        <span id="current-slide">1</span> / <span id="total-slides">17</span>
+    </div>
+
+    <div class="nav-buttons">
+        <button class="nav-btn" id="prev-btn" onclick="previousSlide()">← Previous</button>
+        <button class="nav-btn" id="next-btn" onclick="nextSlide()">Next →</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+
+        document.getElementById('total-slides').textContent = totalSlides;
+
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (n + totalSlides) % totalSlides;
+            slides[currentSlide].classList.add('active');
+            
+            document.getElementById('current-slide').textContent = currentSlide + 1;
+            
+            // Update button states
+            document.getElementById('prev-btn').disabled = currentSlide === 0;
+            document.getElementById('next-btn').disabled = currentSlide === totalSlides - 1;
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides - 1) {
+                showSlide(currentSlide + 1);
+            }
+        }
+
+        function previousSlide() {
+            if (currentSlide > 0) {
+                showSlide(currentSlide - 1);
+            }
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                e.preventDefault();
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                previousSlide();
+            }
+        });
+
+        // Initialize
+        showSlide(0);
+    </script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Dispute Resolution - Nawarkhel Project</title>
+<style>
+  body{font-family:Segoe UI, Roboto, Arial; background:#f8fafc; color:#000; margin:0}
+  .deck{width:100vw;height:100vh;overflow:hidden;position:relative}
+  .slide{display:none;padding:56px;box-sizing:border-box;height:100vh}
+  .slide.active{display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .title{font-size:56px;color:#000;margin-bottom:8px;font-weight:700;letter-spacing:0.4px}
+  .subtitle{font-size:22px;color:#000;margin-bottom:18px}
+  .card{background:#ffffff;padding:32px;border-radius:16px;border:1px solid rgba(15,23,42,0.06);box-shadow:0 12px 30px rgba(2,6,23,0.06);max-width:1280px;width:95%;font-size:18px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+  h2{color:#000;margin:0 0 12px;font-size:28px}
+  ul{margin:0;padding-left:18px;color:#000;font-size:18px;line-height:1.6}
+  .flow-svg{width:100%;height:420px}
+  .nav{position:fixed;bottom:24px;right:24px;display:flex;gap:10px}
+  button{background:#2563eb;color:white;border:0;padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:600}
+  .slide-count{position:fixed;bottom:24px;left:24px;background:rgba(2,6,23,0.04);padding:8px 12px;border-radius:8px;color:#000;font-weight:600}
+</style>
+</head>
+<body>
+<div class="deck">
+  <!-- Slide 1: Title -->
+  <section class="slide active" id="s1">
+    <div class="card" style="text-align:center">
+      <img src="../img/nk-logo.png" alt="Nawarkhel Logo" style="width:140px;height:140px;border-radius:50%;border:6px solid rgba(255,255,255,0.08);margin-bottom:18px">
+      <div class="title">Dispute Resolution System</div>
+      <div class="subtitle">Digitizing traditional Jirga processes — transparent, auditable, and community-focused</div>
+      <p style="color:#000;max-width:900px;margin:0 auto">This presentation explains the features, actors, and workflow of the Dispute Resolution module in the Nawarkhel Project.</p>
+    </div>
+  </section>
+
+  <!-- Slide 2: Overview -->
+  <section class="slide" id="s2">
+    <div class="card">
+      <h2>Overview</h2>
+      <p>The Dispute Resolution system lets Nawarkhel people submit disputes online using CNIC or tracking number, enables admin review and assignment to Jirga panels, schedules hearings, collects evidence, records decisions, and publishes auditable PDF decisions.</p>
+    </div>
+  </section>
+
+  <!-- Slide 3: Goals -->
+  <section class="slide" id="s3">
+    <div class="card grid">
+      <div>
+        <h2>Goals</h2>
+        <ul>
+          <li>Preserve cultural Jirga practices with digital support</li>
+          <li>Increase transparency and traceability</li>
+          <li>Speed up case handling and notification</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Key Benefits</h2>
+        <ul>
+          <li>Online submission & tracking</li>
+          <li>Audit logs and activity trails</li>
+          <li>PDF decision generation for record-keeping</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide 4: Actors & Features -->
+  <section class="slide" id="s4">
+    <div class="card grid">
+      <div>
+        <h2>Actors</h2>
+        <ul>
+          <li>Nawarkhel people / Complainant</li>
+          <li>Admin / Case Manager</li>
+          <li>Jirga Panel Members</li>
+          <li>Recorder / Clerk</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Core Features</h2>
+        <ul>
+          <li>CNIC-based submission and auto-fill</li>
+          <li>Evidence upload & attachment management</li>
+          <li>Panel assignment & scheduling</li>
+          <li>Decision recording & approval workflow</li>
+          <li>PDF generation and notification to Nawarkhel people</li>
+          <li>Role-based access and audit logging</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide 5: Public Features -->
+  <section class="slide" id="s5">
+    <div class="card">
+      <h2>Public Features</h2>
+      <ul>
+        <li>Submit dispute via form (CNIC or tracked ID)</li>
+        <li>Upload supporting files and photos</li>
+        <li>Track case status online</li>
+        <li>Download final decision PDF</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Slide 6: Admin Features -->
+  <section class="slide" id="s6">
+    <div class="card">
+      <h2>Admin Features</h2>
+      <ul>
+        <li>Review & validate submissions</li>
+        <li>Assign Jirga panel members</li>
+        <li>Schedule hearings and notify members</li>
+        <li>Record decisions and request approvals</li>
+        <li>Generate reports & export data</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Slide 7: Security & Audit -->
+  <section class="slide" id="s7">
+    <div class="card">
+      <h2>Security & Audit</h2>
+      <ul>
+        <li>PDO prepared statements for DB safety</li>
+        <li>Role-based access control (RBAC)</li>
+        <li>Activity logs, IP recording, timestamps</li>
+        <li>File validation for uploads</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Slide 8: Workflow (Flowchart) -->
+  <section class="slide" id="s8">
+    <div class="card" style="padding:18px;">
+      <h2>Workflow</h2>
+      <svg class="flow-svg" viewBox="0 0 1200 420" xmlns="http://www.w3.org/2000/svg">
+        <!-- Nodes (wider, taller, bolder text) -->
+        <defs>
+          <marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto">
+            <path d="M0,0 L10,5 L0,10 z" fill="#475569" />
+          </marker>
+        </defs>
+
+        <rect x="20" y="40" rx="10" ry="10" width="200" height="80" fill="#0ea5a4" opacity="0.98"/>
+        <text x="120" y="92" font-size="18" fill="#000" text-anchor="middle" font-weight="700">Submit Dispute</text>
+
+        <rect x="250" y="40" rx="10" ry="10" width="220" height="80" fill="#60a5fa" opacity="0.98"/>
+        <text x="360" y="92" font-size="18" fill="#000" text-anchor="middle" font-weight="700">Admin Review</text>
+
+        <rect x="500" y="40" rx="10" ry="10" width="220" height="80" fill="#f59e0b" opacity="0.98"/>
+        <text x="610" y="92" font-size="18" fill="#000" text-anchor="middle" font-weight="700">Assign Panel</text>
+
+        <rect x="750" y="40" rx="10" ry="10" width="220" height="80" fill="#34d399" opacity="0.98"/>
+        <text x="860" y="92" font-size="18" fill="#000" text-anchor="middle" font-weight="700">Schedule Hearing</text>
+
+        <rect x="1000" y="40" rx="10" ry="10" width="220" height="80" fill="#f87171" opacity="0.98"/>
+        <text x="1110" y="92" font-size="18" fill="#000" text-anchor="middle" font-weight="700">Record Decision</text>
+
+        <!-- Connecting arrows (adjusted spacing) -->
+        <line x1="220" y1="80" x2="250" y2="80" stroke="#475569" stroke-width="3" marker-end="url(#arrow)" />
+        <line x1="470" y1="80" x2="500" y2="80" stroke="#475569" stroke-width="3" marker-end="url(#arrow)" />
+        <line x1="720" y1="80" x2="750" y2="80" stroke="#475569" stroke-width="3" marker-end="url(#arrow)" />
+        <line x1="970" y1="80" x2="1000" y2="80" stroke="#475569" stroke-width="3" marker-end="url(#arrow)" />
+
+        <!-- Downstream: Approval & PDF (larger boxes) -->
+        <rect x="520" y="210" rx="10" ry="10" width="260" height="80" fill="#a78bfa" opacity="0.98"/>
+        <text x="650" y="255" font-size="18" fill="#000" text-anchor="middle" font-weight="700">Approve Decision</text>
+        <line x1="1110" y1="120" x2="650" y2="210" stroke="#475569" stroke-width="3" marker-end="url(#arrow)" />
+
+        <rect x="900" y="210" rx="10" ry="10" width="260" height="80" fill="#fbbf24" opacity="0.98"/>
+        <text x="1030" y="255" font-size="18" fill="#000" text-anchor="middle" font-weight="700">Generate PDF</text>
+        <line x1="780" y1="250" x2="900" y2="250" stroke="#475569" stroke-width="3" marker-end="url(#arrow)" />
+
+      </svg>
+      <p style="color:#000;margin-top:12px;font-weight:600">Flow: Submit → Review → Assign → Schedule → Record → Approve → PDF & Notify</p>
+    </div>
+  </section>
+
+  <!-- Slide 9: Detailed Steps -->
+  <section class="slide" id="s9">
+    <div class="card">
+      <h2>Detailed Steps</h2>
+      <ol style="color:#000;margin-left:18px">
+        <li>Nawarkhel people fill form, attach evidence, and submit.</li>
+        <li>Admin validates, requests clarifications if needed, then assigns to a panel.</li>
+        <li>Panel hears case, clerk uploads hearing notes and evidence.</li>
+        <li>Panel records decision; admin reviews and approves.</li>
+        <li>System generates PDF decision and notifies Nawarkhel people via available channels.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Slide 10: Contacts & Next Steps -->
+  <section class="slide" id="s10">
+    <div class="card">
+      <h2>Next Steps & Contacts</h2>
+      <ul>
+        <li>Train panel members on the digital workflow</li>
+        <li>Configure notification channels (email/SMS)</li>
+        <li>Pilot with selected villages</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Slide 11: Thank You -->
+  <section class="slide title-slide" id="s11">
+    <div class="card" style="text-align:center;background:transparent;box-shadow:none;padding:0">
+      <img src="../img/nk-logo.png" alt="logo" style="width:120px;height:120px;border-radius:50%"> 
+      <div class="title" style="margin-top:18px">Thank You</div>
+      <div class="subtitle">Dispute Resolution - Nawarkhel Project</div>
+    </div>
+  </section>
+
+  <div class="slide-count" id="count">1 / 11</div>
+  <div class="nav">
+    <button onclick="prev()">◀ Prev</button>
+    <button onclick="next()">Next ▶</button>
+  </div>
+</div>
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let idx = 0;
+  function show(i){slides[idx].classList.remove('active');idx=i;slides[idx].classList.add('active');document.getElementById('count').textContent=(idx+1)+' / '+slides.length}
+  function next(){ if(idx<slides.length-1) show(idx+1) }
+  function prev(){ if(idx>0) show(idx-1) }
+  document.addEventListener('keydown', e=>{ if(e.key==='ArrowRight') next(); if(e.key==='ArrowLeft') prev(); })
+  // init
+  slides.forEach(s=>s.classList.remove('active'));
+  slides[0].classList.add('active');
+  document.getElementById('count').textContent='1 / '+slides.length;
+</script>
+</body>
+</html>

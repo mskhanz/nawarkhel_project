@@ -1,0 +1,532 @@
+=== NAWARKHEL COMPLETE FAMILY TREE ===
+Generated: 2026-02-10 11:37:02
+Total Individuals: 518
+Shared Ancestors: 402
+Structure: Single Unified Tree (Shared Ancestor Grouping)
+
+👑 ⭐ NAWARKHEL FAMILY (Common Ancestor)
+  ┣━ Azam Khan [18 descendants]
+      ├─ Shahbaz Khan [13 descendants]
+        ├─ Diyar Khan [7 descendants]
+          ├─ Yusaf Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ M yaqub Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Yousaf khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Muhammad Yousaf Khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Yaqoob Khan [3 descendants]
+            └─ ... 3 more descendants
+        ├─ Haji Muhammad Diyar khan [1 descendants]
+          ├─ Haji Muhammad Yaqoob Khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Habib Khan [3 descendants]
+          ├─ Amir Bahadur khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Arab Ali Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Humayun Khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Diyar khan [4 descendants]
+          ├─ Yaqoob khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Muhammad Yaqoob Khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Haji Diyar Khan [1 descendants]
+        ├─ Muhammad Diyar Khan [1 descendants]
+          ├─ Muhammad yaqoob Khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Umara Khan [2 descendants]
+          ├─ Shad Ali khan [3 descendants]
+            └─ ... 3 more descendants
+          ├─ Shad Ali Khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Shahbaz khan [11 descendants]
+        ├─ Umara khan [3 descendants]
+          ├─ Haji Bahadar khan [6 descendants]
+            └─ ... 3 more descendants
+          ├─ Shahid Ali khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Habib khan [4 descendants]
+          ├─ Hamayun khan [6 descendants]
+            └─ ... 4 more descendants
+          ├─ Arab ali khan [2 descendants]
+            └─ ... 1 more descendants
+        ├─ DIYAR KHAN [1 descendants]
+          ├─ YAQOOB KHAN [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Haji Umara khan [2 descendants]
+        ├─ Umra khan [2 descendants]
+          ├─ Shad ali khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Haji Umra khan [2 descendants]
+          ├─ Shahad Ali khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Shabaz Khan [1 descendants]
+      ├─ Faizulah Khan [1 descendants]
+        ├─ Shad Muhammad Khan [1 descendants]
+          ├─ Ali gohar khan [2 descendants]
+            └─ ... 2 more descendants
+      ├─ Sadat khan [9 descendants]
+        ├─ Shahdad khan [3 descendants]
+          ├─ Khwaja Muhammad khan [3 descendants]
+            └─ ... 2 more descendants
+          ├─ Hayat khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Jafar khan [9 descendants]
+          ├─ Jamdad khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Murad khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Mir Zaman khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Adam khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Ameer zaman khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Taj muhammad [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Sher afzal khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Shadad Khan [1 descendants]
+  ┣━ Ismail Khan [15 descendants]
+      ├─ Saadat Khan [3 descendants]
+        ├─ Jaffar Khan [1 descendants]
+          ├─ Mir Zaman Khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Shahdad Khan [1 descendants]
+          ├─ Hayat Khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Shahdat khan [1 descendants]
+  ┣━ Ibrahim Khan [15 descendants]
+      ├─ Khoidad Khan [6 descendants]
+        ├─ Ameer Ullah Khan [1 descendants]
+          ├─ Aziz Ahmad Khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ AamirUllah Khan [2 descendants]
+          ├─ Abdul Raheim Khan [2 descendants]
+            └─ ... 1 more descendants
+        ├─ Amirullah Khan [2 descendants]
+          ├─ Ameerzada Khan [2 descendants]
+            └─ ... 1 more descendants
+        ├─ Amir Ullah Khan [1 descendants]
+      ├─ Allah Dad Khan [1 descendants]
+        ├─ Mohammad Khan [1 descendants]
+          ├─ Mukarram Khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ ALLAH Dad khan [4 descendants]
+        ├─ Muhammad khan [5 descendants]
+          ├─ Mutable khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Bostan khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Mukaram khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Aminrullah khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Mokaram khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Muhammad Khan [6 descendants]
+          ├─ Abdul Mutkalib khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Ameen-u-Allah khan [3 descendants]
+            └─ ... 1 more descendants
+          ├─ Bostan Khan [3 descendants]
+            └─ ... 3 more descendants
+      ├─ Allahdad Khan [3 descendants]
+        ├─ MUHAMMAD Khan [1 descendants]
+      ├─ Azad khan [1 descendants]
+        ├─ Gulam Muhammad khan [1 descendants]
+          ├─ Muhtiar Muhammad khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Said Khan [6 descendants]
+        ├─ Azad Khan [8 descendants]
+          ├─ Dost Muhammad  [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Atta Muhammad khan [3 descendants]
+            └─ ... 2 more descendants
+          ├─ Yar Muhammad Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Dost Muhammad Khan [6 descendants]
+            └─ ... 1 more descendants
+        ├─ Azad Kjan [1 descendants]
+  ┣━ Lakhkar Khan [12 descendants]
+      ├─ Jaan Khan [1 descendants]
+        ├─ Ghulam Khan [19 descendants]
+          ├─ Muhammad Zaman [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Muhammad zaman Khan [6 descendants]
+            └─ ... 3 more descendants
+          ├─ Muhammad Zaman Khan [4 descendants]
+            └─ ... 2 more descendants
+          ├─ Muhammad zaman khan [10 descendants]
+            └─ ... 6 more descendants
+          ├─ FardulKhan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Meer Zaman Khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Meer Zaman khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Fardul Khan [4 descendants]
+            └─ ... 2 more descendants
+          ├─ Muhammad Zaman khan [9 descendants]
+            └─ ... 3 more descendants
+      ├─ Ismial Khan [2 descendants]
+        ├─ sadaat Khan [1 descendants]
+          ├─ jafar khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Jehan Khan [15 descendants]
+        ├─ Ghulam khan [29 descendants]
+          ├─ Mohammed zaman khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Pardol khan [4 descendants]
+            └─ ... 1 more descendants
+          ├─ Fardul khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Poordal khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Khan Mammad khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Pordal khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Fardol khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Khan Muhammad [2 descendants]
+            └─ ... 2 more descendants
+      ├─ Jehan khan [21 descendants]
+        ├─ Gulam khan [1 descendants]
+          ├─ Mohammad zaman khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Sayed Khan [1 descendants]
+      ├─ Ameer Khan [13 descendants]
+        ├─ Namdar Khan [5 descendants]
+          ├─ Ubab Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Zareen Khan [4 descendants]
+            └─ ... 2 more descendants
+          ├─ Zarin Khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Namdaar Khan [1 descendants]
+        ├─ Rasool Khan [4 descendants]
+          ├─ Rosham Khan [4 descendants]
+            └─ ... 2 more descendants
+          ├─ Faiz talab khan [10 descendants]
+            └─ ... 3 more descendants
+        ├─ Rasool khan [9 descendants]
+          ├─ Rosham khan [8 descendants]
+            └─ ... 6 more descendants
+          ├─ Faiz Talab Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Roshan khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Sardar Khan [6 descendants]
+          ├─ Yousaf Khan [5 descendants]
+            └─ ... 3 more descendants
+          ├─ Pordal Khan [2 descendants]
+            └─ ... 1 more descendants
+  ┣━ Lakhkar khan [56 descendants]
+      ├─ Jahan khan [6 descendants]
+      ├─ Ibrahim khan [23 descendants]
+        ├─ Khudadad khan [17 descendants]
+          ├─ Abdulghafoor khan [4 descendants]
+            └─ ... 1 more descendants
+          ├─ Abdul Ghafoor khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Rahmat khan [14 descendants]
+            └─ ... 7 more descendants
+          ├─ Zamarud khan [7 descendants]
+            └─ ... 3 more descendants
+          ├─ Ameerullah khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Allahdad khan [5 descendants]
+          ├─ Akbar khan [6 descendants]
+            └─ ... 4 more descendants
+        ├─ Khoidat khan [1 descendants]
+          ├─ Amir ullah khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Ameer khan [52 descendants]
+        ├─ Namdar khan [24 descendants]
+          ├─ Obab khan [5 descendants]
+            └─ ... 4 more descendants
+          ├─ Najab khan [33 descendants]
+            └─ ... 11 more descendants
+          ├─ Hubab khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Latif khan [12 descendants]
+            └─ ... 6 more descendants
+          ├─ Haji najab khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Ubab khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Obaba khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Namdaar khan [8 descendants]
+          ├─ Wubab khan [2 descendants]
+            └─ ... 1 more descendants
+          ├─ Wobab khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Jhangir khan [2 descendants]
+          ├─ Majeed khan [7 descendants]
+            └─ ... 4 more descendants
+        ├─ Jhangeer khan [5 descendants]
+          ├─ Shad Muhammad khan [7 descendants]
+            └─ ... 5 more descendants
+        ├─ Dilawer khan [1 descendants]
+          ├─ Jafer khan [2 descendants]
+            └─ ... 1 more descendants
+        ├─ Sharif Khan [1 descendants]
+          ├─ SULTAN MUHAMMAD KHAN [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Namdar khan  [1 descendants]
+        ├─ Delawer khan [1 descendants]
+        ├─ Sardar khan [10 descendants]
+          ├─ Zafar khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ attah muhammad khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Masam khan [6 descendants]
+            └─ ... 3 more descendants
+          ├─ Purdil khan [5 descendants]
+            └─ ... 4 more descendants
+        ├─ Khaws khan [1 descendants]
+          ├─ Mirbaz khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Ziarat khan [1 descendants]
+        ├─ Abbas khan [7 descendants]
+          ├─ Rawas khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Noroz khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Nowroz khan [4 descendants]
+            └─ ... 2 more descendants
+          ├─ Norooz khan [4 descendants]
+            └─ ... 3 more descendants
+      ├─ Ismail khan [33 descendants]
+        ├─ Azam khan [18 descendants]
+          ├─ Shabaz khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Haji Shahbaz Khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Sher jang khan [3 descendants]
+          ├─ Firoz khan [3 descendants]
+            └─ ... 2 more descendants
+        ├─ Sher jhang khan [2 descendants]
+          ├─ Firooz khan [2 descendants]
+            └─ ... 1 more descendants
+        ├─ Haji Azam khan [2 descendants]
+          ├─ Haji Shahbaz khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Said Nur [4 descendants]
+          ├─ Shah wali [6 descendants]
+            └─ ... 2 more descendants
+      ├─ Amir khan [5 descendants]
+      ├─ Mauza khan [4 descendants]
+        ├─ Naseem khan [3 descendants]
+          ├─ Qaseem khan [3 descendants]
+            └─ ... 2 more descendants
+        ├─ Hussain khan [18 descendants]
+          ├─ Mukkaram khan [11 descendants]
+            └─ ... 3 more descendants
+          ├─ Nadar khan [5 descendants]
+            └─ ... 4 more descendants
+          ├─ Nadir khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Aslam khan [3 descendants]
+            └─ ... 3 more descendants
+          ├─ Nader khan [2 descendants]
+            └─ ... 2 more descendants
+      ├─ Said khan [2 descendants]
+      ├─ Moza khan [4 descendants]
+        ├─ Husain khan [3 descendants]
+  ┣━ Muhammad Noor Khan  [2 descendants]
+      ├─ Ashraf Khan  [2 descendants]
+        ├─ hussain khan [1 descendants]
+          ├─ mukkaram khan [1 descendants]
+            └─ ... 1 more descendants
+  ┣━ Lahkar khan [28 descendants]
+      ├─ Jahan Khan [1 descendants]
+      ├─ Ameer khab [1 descendants]
+      ├─ Mouza khan [2 descendants]
+        ├─ Hussain kha [1 descendants]
+      ├─ Muzaa khan [1 descendants]
+      ├─ Mouza Khan [6 descendants]
+        ├─ Hussain Khan [8 descendants]
+          ├─ Nadir Khan [6 descendants]
+            └─ ... 1 more descendants
+          ├─ Nadar Khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Mukkaram Khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Husain Khan [1 descendants]
+  ┣━ NA [15 descendants]
+      ├─ Mansoor Khan [1 descendants]
+        ├─ Abdul Muqdalib Khan [1 descendants]
+          ├─ Muqdamil KHan [1 descendants]
+            └─ ... 1 more descendants
+  ┣━ Fateh Khan [2 descendants]
+      ├─ Mir Afzal Khan [8 descendants]
+        ├─ Latif Khan [2 descendants]
+          ├─ Muhammad Ali Khan ( Gul Khan ) [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Muhammad Ali khan(Gul khan) [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Sarfraz Khan [2 descendants]
+          ├─ Enayat Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Akram Khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Sarfaraz khan [12 descendants]
+          ├─ Akram khan [5 descendants]
+            └─ ... 4 more descendants
+          ├─ Enayat khan [2 descendants]
+            └─ ... 1 more descendants
+          ├─ Muhammad ajab khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Inayat ullah khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Ajab khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Muhammad Akram khan [2 descendants]
+            └─ ... 1 more descendants
+          ├─ Muhammad Ajab khan [1 descendants]
+            └─ ... 1 more descendants
+  ┣━ Lakhar khan [11 descendants]
+  ┣━ Miralam khan [3 descendants]
+      ├─ Hashim khan [2 descendants]
+      ├─ Hasham khan [1 descendants]
+        ├─ Muhammad khan baba [1 descendants]
+          ├─ mutalib khan [1 descendants]
+            └─ ... 1 more descendants
+  ┣━ Lahkar Khan [23 descendants]
+      ├─ Amir Khan [1 descendants]
+      ├─ Moza Khan [1 descendants]
+  ┣━ N/A [4 descendants]
+      ├─ Muhammad ayub [1 descendants]
+        ├─ Anwar ali [3 descendants]
+          ├─ Zulfiqar ali  (CNIC: 16201-2175965-9)
+          ├─ Nigar ali (CNIC: 16201-5800725-3)
+          ├─ Waqar ali (CNIC: 16201-3939405-3)
+  ┣━ MUHAMMAD NOOR KHAN [12 descendants]
+      ├─ ASHRAF KHAN [11 descendants]
+        ├─ HUSSIAN KHAN [8 descendants]
+          ├─ MUHAMMAD AMEER KHAN [6 descendants]
+            └─ ... 2 more descendants
+          ├─ MUKARAM KHAN [3 descendants]
+            └─ ... 1 more descendants
+          ├─ MUHAMMAD AMIR KHAN [2 descendants]
+            └─ ... 2 more descendants
+        ├─ HUSSAIN KHAN [2 descendants]
+        ├─ HUSSIANKHAN [1 descendants]
+          ├─ ASLAM KHAN [1 descendants]
+            └─ ... 1 more descendants
+      ├─ DALIL KHAN [1 descendants]
+        ├─ SAHPASND KHAN [1 descendants]
+          ├─ KAPOOR KHAN [1 descendants]
+            └─ ... 1 more descendants
+  ┣━ ABC [3 descendants]
+  ┣━ Lakhker khan [20 descendants]
+      ├─ Zardad khan [1 descendants]
+        ├─ Qurash khan [1 descendants]
+          ├─ Bahadr sher [1 descendants]
+            └─ ... 1 more descendants
+  ┣━ Nawar khan baba [4 descendants]
+  ┣━ Nawar khan [24 descendants]
+      ├─ Lahkar  khan [1 descendants]
+      ├─ Said noor khan [1 descendants]
+        ├─ Shah wali  [1 descendants]
+          ├─ Shaib khan [3 descendants]
+            └─ ... 3 more descendants
+      ├─ Muhammad Noor khan [7 descendants]
+        ├─ Fatah Khan [6 descendants]
+          ├─ Mir Afzal khan [12 descendants]
+            └─ ... 4 more descendants
+        ├─ Fateh khan [1 descendants]
+          ├─ Mir afzal khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Ashraf khan [3 descendants]
+        ├─ Fatah muhammad khan [2 descendants]
+        ├─ Fathi khan [1 descendants]
+          ├─ Mirafzal khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Said noor [2 descendants]
+        ├─ Shah wali khan [5 descendants]
+          ├─ Shab khan [6 descendants]
+            └─ ... 2 more descendants
+          ├─ Saf khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Sahib Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ sahib khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Shahib khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Saeed Noor Khan [1 descendants]
+      ├─ Saeed noor khan [1 descendants]
+      ├─ Saeed Noor khan [2 descendants]
+  ┣━ Nawar Khan [20 descendants]
+      ├─ Ahmad Khan [8 descendants]
+        ├─ Najab Khan [1 descendants]
+          ├─ Jafar Khan [3 descendants]
+            └─ ... 2 more descendants
+        ├─ Khushal khan [29 descendants]
+          ├─ Mahmoud Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Mamoot Kha [3 descendants]
+            └─ ... 2 more descendants
+          ├─ Mamoot khan [6 descendants]
+            └─ ... 3 more descendants
+          ├─ Muzafar khan [7 descendants]
+            └─ ... 1 more descendants
+          ├─ Mamut khan [8 descendants]
+            └─ ... 3 more descendants
+          ├─ Mehmood khan [3 descendants]
+            └─ ... 3 more descendants
+          ├─ Fareed khan [4 descendants]
+            └─ ... 4 more descendants
+          ├─ Mamoot Khan [2 descendants]
+            └─ ... 2 more descendants
+          ├─ Farid khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Mamot khan [1 descendants]
+            └─ ... 1 more descendants
+        ├─ Khushal Khan [2 descendants]
+          ├─ Mamot Khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Alam khan [2 descendants]
+            └─ ... 2 more descendants
+        ├─ Aziz khan [28 descendants]
+          ├─ Amad khan [30 descendants]
+            └─ ... 4 more descendants
+          ├─ Ahmad khan [18 descendants]
+            └─ ... 4 more descendants
+          ├─ Niamat khan [1 descendants]
+            └─ ... 1 more descendants
+          ├─ Nimat Khan [7 descendants]
+            └─ ... 2 more descendants
+          ├─ Nimat khan [1 descendants]
+            └─ ... 1 more descendants
+      ├─ Aziz Khan [8 descendants]
+        ├─ Amad Khan [2 descendants]
+      ├─ Aziz Khan  [1 descendants]
+      ├─ Muhammad Noor Khan [7 descendants]
+        ├─ Ashraf Khan [3 descendants]
+  ┣━ NAWAR KHAN [7 descendants]
+      ├─ MUHAMMAD NOOR KHAN DOBIAN [1 descendants]
+  ┣━ Lakhar Khan [2 descendants]
+      ├─ Muzaa Khan [1 descendants]
+  ┣━ Lahkar khan S/O Nawar khan [2 descendants]
+  ┣━ Nawar Khan baba [2 descendants]
+  ┣━ Lashkar Khan s/o Nur Khan s/o Ajab Khan [2 descendants]
+      ├─ Ibraheim Khan [2 descendants]
+  ┣━ Ibrahim khan  [4 descendants]
+      ├─ Khudadad khan  [3 descendants]
+  ┣━ Jehan khan son of lahkar Khan son of Nawar khan [4 descendants]
+      ├─ Ghulam Khan son of Jehan khan [4 descendants]
+        ├─ Muhammad Zaman khan son of ghulam khan [4 descendants]
+          ├─ Abdurrahman khan son of Muhammad Zaman khan [4 descendants]
+            └─ ... 2 more descendants
+  ┣━ Lakhqar Khan [5 descendants]
+  ┣━ Nawar khan  [3 descendants]
+      ├─ Said Nur khan [1 descendants]
+  ┣━ Lahkhar khan [2 descendants]
